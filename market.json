@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-08 11:58",
-  "lastUpdatedText": "2026年12月08日 11:58",
-  "total": 148,
+  "lastUpdated": "2026-12-08 23:19",
+  "lastUpdatedText": "2026年12月08日 23:19",
+  "total": 149,
   "plugins": [
     {
       "name": "00榛缈插件性能分析",
@@ -422,6 +422,16 @@
       "category": "dep",
       "dependencies": {},
       "repoUrl": "https://github.com/ToolDelta-Basic/PluginMarket/tree/main/前置_MIDI播放器"
+    },
+    {
+      "name": "前置_WO指令通道修复",
+      "folder": "前置_WO指令通道修复",
+      "version": "0.0.4",
+      "author": "RTHLanStar",
+      "description": "修复网易租赁服下 FateArk 接入点 sendwocmd(wo/) 指令被服务端静默丢弃导致插件消息与指令无反应的问题；内置同目标 tellraw 微批合并(<=340B)、超长文本自动分行防断连与 260ms 限速防吞包队列，自动路由至可用的 sendwscmd(ws/) 通道。",
+      "category": "dep",
+      "dependencies": {},
+      "repoUrl": "https://github.com/ToolDelta-Basic/PluginMarket/tree/main/前置_WO指令通道修复"
     },
     {
       "name": "前置_tps计算器",

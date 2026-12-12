@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-12 11:35",
-  "lastUpdatedText": "2026年12月12日 11:35",
+  "lastUpdated": "2026-12-13 03:16",
+  "lastUpdatedText": "2026年12月13日 03:16",
   "total": 149,
   "plugins": [
     {
@@ -46,7 +46,7 @@
     {
       "name": "Lumelta",
       "folder": "Lumelta",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": "Yeah",
       "description": "Lumega on ToolDelta by Yeah",
       "category": "dev",
@@ -386,7 +386,7 @@
     {
       "name": "公会系统",
       "folder": "公会系统",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "author": "星林 & 夏至",
       "description": "允许玩家创建公会",
       "category": "social",
@@ -422,16 +422,6 @@
       "category": "dep",
       "dependencies": {},
       "repoUrl": "https://github.com/ToolDelta-Basic/PluginMarket/tree/main/前置_MIDI播放器"
-    },
-    {
-      "name": "前置_WO指令通道修复",
-      "folder": "前置_WO指令通道修复",
-      "version": "0.0.4",
-      "author": "RTHLanStar",
-      "description": "修复网易租赁服下 FateArk 接入点 sendwocmd(wo/) 指令被服务端静默丢弃导致插件消息与指令无反应的问题；内置同目标 tellraw 微批合并(<=340B)、超长文本自动分行防断连与 260ms 限速防吞包队列，自动路由至可用的 sendwscmd(ws/) 通道。",
-      "category": "dep",
-      "dependencies": {},
-      "repoUrl": "https://github.com/ToolDelta-Basic/PluginMarket/tree/main/前置_WO指令通道修复"
     },
     {
       "name": "前置_tps计算器",
@@ -544,6 +534,16 @@
       "repoUrl": "https://github.com/ToolDelta-Basic/PluginMarket/tree/main/前置_统一消息风格"
     },
     {
+      "name": "前置_聊天代理绕过",
+      "folder": "前置_聊天代理绕过",
+      "version": "0.0.1",
+      "author": "ToolDelta",
+      "description": "在主世界放一个常加载的盔甲架来代发 tellraw 消息, 帮所有走 say_to 和 player.show 的插件绕开网易每秒 5 条的聊天限速",
+      "category": "dep",
+      "dependencies": {},
+      "repoUrl": "https://github.com/ToolDelta-Basic/PluginMarket/tree/main/前置_聊天代理绕过"
+    },
+    {
       "name": "前置_聊天栏菜单",
       "folder": "前置_聊天栏菜单",
       "version": "0.4.1",
@@ -566,7 +566,7 @@
     {
       "name": "协管系统",
       "folder": "协管系统",
-      "version": "0.0.5",
+      "version": "0.0.6",
       "author": "果_k",
       "description": "使协管可以执行部分功能 包括/n视角投射 查询玩家背包物品 设置玩家权限 命令转发 DeepSeek多轮对话等",
       "category": "admin",
@@ -576,7 +576,7 @@
     {
       "name": "单方块空岛系统",
       "folder": "单方块空岛系统",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "author": "猫七街",
       "description": "单方块空岛",
       "category": "world",
@@ -656,7 +656,7 @@
     {
       "name": "基础聊天栏菜单",
       "folder": "基础聊天栏菜单",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "author": "帥気的男主角",
       "description": "",
       "category": "social",
@@ -886,7 +886,7 @@
     {
       "name": "服务器黑名单封禁系统",
       "folder": "服务器黑名单封禁系统",
-      "version": "0.5.4",
+      "version": "0.5.5",
       "author": "丸山彩",
       "description": "通过nv1拉黑式封禁玩家，同时是一个前置插件",
       "category": "anti",
@@ -916,7 +916,7 @@
     {
       "name": "杀戮光环举报",
       "folder": "杀戮光环举报",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "author": "丸山彩",
       "description": "举报使用杀戮光环的玩家并对其检测。",
       "category": "anti",
@@ -1046,7 +1046,7 @@
     {
       "name": "玩家交易所",
       "folder": "玩家交易所",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "author": "猫七街",
       "description": "玩家之间相互交易",
       "category": "eco",
@@ -1106,7 +1106,7 @@
     {
       "name": "白名单&管理员检测",
       "folder": "白名单&管理员检测",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": "猫七街",
       "description": "白名单&管理员检测",
       "category": "anti",
@@ -1116,7 +1116,7 @@
     {
       "name": "白名单&管理员检测云链联动版",
       "folder": "白名单&管理员检测云链联动版",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "author": "猫七街",
       "description": "白名单&管理员检测云链联动版",
       "category": "anti",
@@ -1186,7 +1186,7 @@
     {
       "name": "签到系统",
       "folder": "签到系统",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "author": "权威-马牛逼",
       "description": "100种签到语",
       "category": "data",
@@ -1286,7 +1286,7 @@
     {
       "name": "红包",
       "folder": "红包",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "author": "Q3CC",
       "description": "支持全服口令领取及手气最佳播报，未领完金额自动退回。",
       "category": "dev",
